@@ -2416,7 +2416,7 @@
   <!-- ============ SITE NAVIGATION ============ -->
   <nav class="site-nav" id="siteNav">
     <div class="nav-wrap">
-      <a href="/" class="nav-brand" aria-label="SpecialtyChem AI Homepage">
+      <a href="#" class="nav-brand" aria-label="SpecialtyChem AI Homepage">
         <span class="nav-logo-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round">
@@ -2452,21 +2452,21 @@
         </button>
       </div>
       <nav class="nav-drawer-links">
-        <a href="#" class="nav-drawer-link active" aria-current="page">
+        <a href="Index.html" class="nav-drawer-link active" aria-current="page">
           <span>Home</span>
           <span class="nav-selected-indicator" aria-hidden="true">
             <!-- <span class="nav-selected-dot"></span>
             <span>Active</span> -->
           </span>
         </a>
-        <a href="/SpecialtyChem-AI/ai-functions/" class="nav-drawer-link"><span>AI Function</span></a>
-        <a href="/iot-software/" class="nav-drawer-link"><span>IoT Software</span></a>
-        <a href="/iot-hardware/" class="nav-drawer-link"><span>IoT Hardware</span></a>
-        <a href="/integration/" class="nav-drawer-link"><span>Integration</span></a>
-        <a href="/applications/" class="nav-drawer-link"><span>Applications</span></a>
-        <a href="/knowledge-center/" class="nav-drawer-link"><span>Knowledge Center</span></a>
-        <a href="/about-us/" class="nav-drawer-link"><span>About Us</span></a>
-        <a href="/contact-us/" class="nav-drawer-link"><span>Contact Us</span></a>
+        <a href="Ai_functions.html" class="nav-drawer-link"><span>AI Function</span></a>
+        <a href="IoT_software.html" class="nav-drawer-link"><span>IoT Software</span></a>
+        <a href="IoT_hardware.html" class="nav-drawer-link"><span>IoT Hardware</span></a>
+        <a href="Integration.html" class="nav-drawer-link"><span>Integration</span></a>
+        <a href="Applications.html" class="nav-drawer-link"><span>Applications</span></a>
+        <a href="Knowledge_center.html" class="nav-drawer-link"><span>Knowledge Center</span></a>
+        <a href="About_us.html" class="nav-drawer-link"><span>About Us</span></a>
+        <a href="Contact_us.html" class="nav-drawer-link"><span>Contact Us</span></a>
       </nav>
     </aside>
     <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
@@ -4305,7 +4305,7 @@
     <div class="wrap footer-grid">
       <!-- Brand Column -->
       <div class="footer-col-brand">
-        <a href="#" class="nav-brand" aria-label="SpecialtyChem AI Homepage">
+        <a href="#home" class="nav-brand" aria-label="SpecialtyChem AI Homepage">
           <span class="nav-logo-icon">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round">
@@ -4327,9 +4327,9 @@
       <div class="footer-col">
         <h3 class="footer-col-title">Important Links</h3>
         <nav class="footer-links" aria-label="Important Links">
-          <a href="/">Home</a>
-          <a href="/about-us/">About Us</a>
-          <a href="/contact-us/">Contact Us</a>
+          <a href="Index.html">Home</a>
+          <a href="About_us.html">About Us</a>
+          <a href="Contact_us.html">Contact Us</a>
         </nav>
       </div>
 
@@ -4337,10 +4337,10 @@
       <div class="footer-col">
         <h3 class="footer-col-title">Quick Links</h3>
         <nav class="footer-links" aria-label="Quick Links">
-          <a href="/ai-functions/">AI Functions</a>
-          <a href="/iot-software/">IoT Software</a>
-          <a href="/iot-hardware/">IoT Hardware</a>
-          <a href="/integration/">Integration</a>
+          <a href="Ai_functions.html">AI Functions</a>
+          <a href="IoT_software.html">IoT Software</a>
+          <a href="IoT_hardware.html">IoT Hardware</a>
+          <a href="Integration.html">Integration</a>
         </nav>
       </div>
 
@@ -4348,8 +4348,8 @@
       <div class="footer-col">
         <h3 class="footer-col-title">Useful Links</h3>
         <nav class="footer-links" aria-label="Useful Links">
-          <a href="/applications/">Applications</a>
-          <a href="/knowledge-center/">Knowledge Center</a>
+          <a href="Applications.html">Applications</a>
+          <a href="Knowledge_center.html">Knowledge Center</a>
         </nav>
       </div>
     </div>
@@ -4424,13 +4424,13 @@
     });
 
     if (navDrawer) {
-      var currentPath = (window.location.pathname.split('/').pop() || 'Home.html').toLowerCase();
-      if (currentPath === '' || currentPath === 'index.html') currentPath = 'home.html';
+      var currentPath = (window.location.pathname.split('/').pop() || 'Index.html').toLowerCase();
+      if (currentPath === '' || currentPath === 'index.html') currentPath = 'Index.html';
 
       var navLinks = navDrawer.querySelectorAll('.nav-drawer-link');
       navLinks.forEach(function (link) {
         var href = (link.getAttribute('href') || '').toLowerCase();
-        if (href && (href === currentPath || (currentPath === 'home.html' && href.indexOf('home.html') !== -1))) {
+        if (href && (href === currentPath || (currentPath === 'Index.html' && href.indexOf('Index.html') !== -1))) {
           link.classList.add('active');
           link.setAttribute('aria-current', 'page');
           if (!link.querySelector('.nav-selected-indicator')) {
